@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup 2026 Showcase",
+  "description": "An immersive cinematic single-page showcase for the historic co-hosted 2026 FIFA World Cup in USA, Canada, and Mexico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
